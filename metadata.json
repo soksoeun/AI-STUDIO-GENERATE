@@ -1,0 +1,10 @@
+{
+  "name": "GlowGen Formulation & Skin Scan Clinic",
+  "description": "A high-performance product formulation auditor and clinical B2C consumer facial scanner powered by Gemini and Firebase.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

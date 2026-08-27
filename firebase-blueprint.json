@@ -1,0 +1,41 @@
+{
+  "entities": {
+    "Analysis": {
+      "title": "Product Analysis",
+      "description": "Stored results of a product analysis session",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The UID of the owner" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "data": { "type": "object", "description": "The MasterData object matching the frontend types" },
+        "productName": { "type": "string" },
+        "category": { "type": "string" }
+      },
+      "required": ["userId", "createdAt", "data"]
+    },
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "User specific settings and metadata",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "lastActive": { "type": "string", "format": "date-time" },
+        "theme": { "type": "string" },
+        "language": { "type": "string" }
+      },
+      "required": ["email"]
+    }
+  },
+  "firestore": {
+    "/analyses/{analysisId}": {
+      "schema": "Analysis",
+      "description": "Collection of all product analyses"
+    },
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Individual user profiles"
+    }
+  }
+}
